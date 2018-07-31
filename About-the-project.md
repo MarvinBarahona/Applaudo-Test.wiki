@@ -1,5 +1,3 @@
-# About the project
-
 This project has been develop using the MEAN stack. This is the back end (NodeJS and Express framework), and the front end (the Angular part) will be develop in another repository. 
 
 MongoDB Atlas is the DBaaS to deploy this proyect. 
