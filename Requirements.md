@@ -1,4 +1,4 @@
-You can [see this list as PDF](https://1drv.ms/b/s!AmMpRzMhb_KTk24Q4rl9wiaD1Jz1)
+You can [see this list as PDF](https://onedrive.live.com/embed?cid=93F26F2133472963&resid=93F26F2133472963%212542&authkey=AOtTTfu_hh4ILX0&em=2)
 
 This challenge is designed to put your skills to the test by designing and building a good REST API to manage a small snacks store using NodeJS.
 
