@@ -1,6 +1,5 @@
-Welcome to the Applaudo-Test wiki!
+Welcome to the Applaudo-Test wiki! Here you can find info: 
 
-Here you can find info: 
 * **About the project**
    * [About](https://github.com/MarvinBarahona/Applaudo-Test/wiki/About-the-project)
    * [Requirements](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Requirements)
