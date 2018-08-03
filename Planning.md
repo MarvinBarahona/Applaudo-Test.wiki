@@ -1,30 +1,117 @@
-## Initial (v0.0.0)
-* Overall planning (this list)
-* Create Onedrive folder to store images and docs
-* Create repository (this repository)
-* Create Heroku app and integrate it with repository
-* Create MongoDB Atlas instance
-* Add pages to Github wiki: 
-   * About the project
-   * Requirements
-   * Planning (this page)
-   * Technologies and packages
-* First commits
-   * Create node project
-   * Init Git Flow
-   * Add: 
-        * Express
-        * Dotenv
-        * Morgan
-        * Nodemon
-   * Develop home route
-   * Add Mongoose
-   * Develop test route
-* Create Postman collection
-* Create database dump
-* Add README
-* Add pages to Github wiki: 
-   * Installation guide
-   * API references
-   * Changelog
-* Deploy to Heroku
+## Part 1: Init project
+- [x] Overall planning (this list)
+- [x] Create Onedrive folder to store images and docs
+- [x] Create repository (this repository)
+- [x] Create Heroku app and integrate it with repository
+- [x] Create MongoDB Atlas instance
+- [x] Add pages to Github wiki
+   
+### 1.1 Code 
+- [x] Feature InitProject:
+   - [x] Create node project (Init Git Flow)
+   - [x] Add packages (Express, Dotenv, Nodemon, Mongoose)
+- [x] Feature TestRoutes
+   - [x] Develop home route
+   - [x] Develop test route
+   - [x] Add Morgan
+   - [x] Create Postman collection
+   - [x] Create database dump
+   - [x] Add README
+- [x] Test deploy to Heroku
+
+### 1.2 Wiki
+- [x] About the project
+- [x] Requirements
+- [x] Planning (this page)
+- [x] Technologies and packages
+- [ ] Installation guide
+- [x] API references
+- [x] Changelog
+
+## Part 2: Design
+- [ ] Security strategy
+- [ ] Security DB model
+- [ ] API routes
+- [ ] Business DB model
+- [ ] Add pages to wiki
+   - [ ] Database models
+   - [ ] Security references
+   - [ ] API references
+
+## Part 3: Code 
+### 3.1 Security (v0.1.0)
+- [ ] Feature PrepareCode
+   - [ ] Remove test routes
+   - [ ] Add API versioning
+- [ ] Feature AddLogin
+   - [ ] Add security models
+   - [ ] Add jwt
+   - [ ] Add login route
+   - [ ] Add profile route
+- [ ] Feature TestSecurity
+   - [ ] Add security middleware
+   - [ ] Add a route per role to test security
+- [ ] Release
+   - [ ] Add DB dump
+   - [ ] Add Postman collection
+   - [ ] Adjust readme and code version
+- [ ] Adjust wiki: 
+   - [ ] API references
+   - [ ] Packages
+   - [ ] Changelog
+   - [ ] Planning
+   - [ ] Requirements
+
+### 3.2 Product management (v0.2.0)
+- Feature CreateDeleteProduct
+   - [ ] Add business models
+   - [ ] Add product creation route
+   - [ ] Add product delete route
+- Feature UpdateProduct
+   - [ ] Add product update route
+   - [ ] Add product updates log
+- Feature GetProducts
+   - [ ] Add product list route (pagination, search by name)
+   - [ ] Modify product list route (expand info if admin)
+- [ ] Release
+   - [ ] Add DB dump
+   - [ ] Add Postman collection
+   - [ ] Adjust readme and code version
+- [ ] Adjust wiki: 
+   - [ ] API references
+   - [ ] Packages
+   - [ ] Changelog
+   - [ ] Planning
+   - [ ] Requirements
+
+### 3.3 Shopping and liking (v1.0.0)
+- Feature Shopping
+   - [ ] Add shop creation route
+   - [ ] Add my shops route
+- Feature Liking
+   - [ ] Add like route
+   - [ ] Add unlike route
+   - [ ] Add my likes route
+   - [ ] Modify product list route (order by name or popularity)
+- [ ] Release
+   - [ ] Add DB dump
+   - [ ] Add Postman collection
+   - [ ] Adjust readme and code version
+- [ ] Adjust wiki: 
+   - [ ] API references
+   - [ ] Packages
+   - [ ] Changelog
+   - [ ] Planning
+   - [ ] Requirements
+
+## Front end Demo
+- [ ] Add front-end folder and init Angular project
+- [ ] Code Angular project 
+   - [ ] Get products (paginated)
+   - [ ] Search product by name
+
+## Future changes (ToDo list, for API version v1.1)
+* Add files structure to wiki
+* Route to get log of the shopping (for admin)
+* Route to get log of products changes (for admin)
+* Superadmin (users management) 
