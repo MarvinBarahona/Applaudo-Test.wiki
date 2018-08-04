@@ -66,3 +66,11 @@ In MongoDB Compass, you must create the database with the name _applaudo_ and al
 
 After this, use the option Collection->Import data, and select the matching file. _You should do this for every file in the import folder._
 
+## Postman collection
+[Postman](https://www.getpostman.com/) is a tool to 
+
+In the [postman folder](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/postman), there's is a folder named _environments_. This [postman environments](https://www.getpostman.com/docs/v6/postman/environments_and_globals/manage_environments) are use to have the same collection but with differents API base URL: 
+* applaudoTestLocal environment has the base URL pointing to localhost. 
+* applaudoTestHeroku environment points to the Heroku demo deploy base URL. 
+
+You must import at least on of this environments to use the postman collection later. To import, 
