@@ -33,11 +33,36 @@ This will start the app using nodemon,so every time some file in the src folder 
 
 
 ## Load database
-You can find a [dump of the database in the repository](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/dump)
+You can find a [dump of the database in the repository](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/dump). In here, there's two folders: _import_ that contains only the data, and _restore_ the contains data and metadata to restore the database. 
 
-There are several ways to load the data into the database in MongoDB. The most commons are via [mongoimport tool](https://docs.mongodb.com/manual/reference/program/mongoimport/) or via [MongoDB Compass](https://docs.mongodb.com/compass/master/import-export/#import-data-into-a-collection)
+There are several ways to import the data into the database in MongoDB. The most commons are via [mongoimport tool](https://docs.mongodb.com/manual/reference/program/mongoimport/) or via [MongoDB Compass](https://docs.mongodb.com/compass/master/import-export/#import-data-into-a-collection)
 
-Here's a example of how to import with each of this two options.  
+To restore the database, we use the [mongorestore tool](https://docs.mongodb.com/manual/reference/program/mongoimport/). By the time this project in been develop, MongoDBCompass don't support restoring. 
+
+Here's a example of how to import with each of two import options above and one on how to restore. 
+
+### mongorestore
+Like mongoimport, mongorestore is a command line tool installed with MongoDB server; but, unlike mongoimport, this restore the state of collection (data and metadata). It also support restoring multiple collections at once. Go to the [restore folder](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/dump/restore) and run the command: 
+
+```
+mongorestore --db applaudo ./ --drop
+```
+
+This will load all the data from this folder into the database applaudo. Again, the --drop option clean the database before restoring. 
 
 ### mongoimport
-mongoimport is a command line tool installed with MongoDB Server. To import data to the database
+mongoimport is a command line tool installed with MongoDB Server. In linux SO, it's in the mongodb-org-tools packages.
+
+To import data to the database, run the next command inside the [import folder](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/dump/import): 
+
+```
+mongoimport --db applaudo <<filename>> --drop
+```
+
+This will load the content of the file into a collection in the applaudo database, name as the file. The --drop option clean the collection before importing the data (to avoid duplicated documents). _You should run this command for every file in the import folder_ to get all the data in this folder. 
+
+### Compass
+In MongoDB Compass, you must create the database with the name _applaudo_ and all the colletions, named as every file in the [import folder](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/dump/import). 
+
+After this, use the option Collection->Import data, and select the matching file. _You should do this for every file in the import folder._
+
