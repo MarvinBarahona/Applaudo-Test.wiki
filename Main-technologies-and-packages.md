@@ -2,6 +2,10 @@
 
 This project has been develop using the MEAN stack. This is the back end (**NodeJS** and **Express** framework), that retrieves the data from a **MongoDB** database. **Angular** is use for the front end. 
 
+This doesn't use ES6 syntax for import packages, so [Babel](https://www.npmjs.com/package/babel-cli) isn't used. 
+
+It uses Promises instead of callbacks in all custom functions that requires it; and in the packages that allow both, as Mongoose.  
+
 ## Dependencies
 There's two main packages: the framework **express**, to create the API; and the ODM **mongoose** to transform the database document into NodeJS objects.  
 
