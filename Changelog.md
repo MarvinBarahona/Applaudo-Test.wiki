@@ -1,4 +1,7 @@
-## v0.0.1 Fixing Postman Environment
+## v0.0.2 Fixing database dump
+* Adding database restore files; changing the import files into the dump/import folder. 
+
+## v0.0.1 Fixing Postman environment
 * Fixing a misspelling in /postman/environments/applaudoTestHeroku.postman_environment.json file
 
 ## v0.0.0 Initial state
