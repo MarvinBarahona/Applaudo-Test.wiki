@@ -24,15 +24,15 @@
 - [x] Requirements
 - [x] Planning (this page)
 - [x] Technologies and packages
-- [ ] Installation guide
+- [x] Installation guide
 - [x] API references
 - [x] Changelog
 
 ## Part 2: Design
-- [ ] Security strategy
-- [ ] Security DB model
-- [ ] API routes
-- [ ] Business DB model
+- [x] Security strategy
+- [x] Security DB model
+- [x] API routes
+- [x] Business DB model
 - [ ] Add pages to wiki
    - [ ] Database models
    - [ ] Security references
