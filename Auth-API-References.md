@@ -1,18 +1,3 @@
-## API Auth
-The API uses the Authorizarion HTTP header to authenticate and authorize the user to use some of the routes. A user has authorization if his role has the permission to access to the route, [related in the database](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Database#security). 
-
-You should check which roles has the permission to access each route in the [API references](https://github.com/MarvinBarahona/Applaudo-Test/wiki/API-Reference)
-
-The Authorization header must contain the [JSON web token(JWT)](https://jwt.io/introduction/) obtained at the login.
-
-### Considerations: 
-1) The JWT *expired after 2 hours*. After this, you must obtain another JWT. 
-1) If you send a JWT the API will try to validate it, even if you're trying to access to a public (all users allowed) route. 
-1) Try to access via an expired or invalid token will return HTTP *status 401*. 
-1) Try to access with a valid token, but not with the right role, will return HTTP *status 403*.
-
-***
-
 ### Login
 *Not implemented yet*
 ```http
