@@ -34,8 +34,8 @@
 - [x] API routes
 - [x] Business DB model
 - [ ] Add pages to wiki
-   - [ ] Database models
-   - [ ] Security references
+   - [x] Database models
+   - [x] Security references
    - [ ] API references
 
 ## Part 3: Code 
