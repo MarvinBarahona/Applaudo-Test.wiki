@@ -26,7 +26,7 @@ Here's an overall view of all the routes on the API:
 ### Purchase
 | Route                   | Name            | Description           | Roles         |
 | ----------------------- | --------------- | --------------------- | ------------- |
-| _POST_ **/purchases     | Create purchase | Create a new purchase | admin, client |
+| _POST_ **/purchases**   | Create purchase | Create a new purchase | admin, client |
 | _GET_ **/me/purchases** | My purchases    | Get my purchases      | admin, client |
 
 ### Liking
