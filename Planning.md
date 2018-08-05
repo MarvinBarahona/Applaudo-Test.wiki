@@ -41,7 +41,6 @@
 ## Part 3: Code 
 ### 3.1 Security (v0.1.0)
 - [ ] Feature PrepareCode
-   - [ ] Remove test routes
    - [ ] Add API versioning
 - [ ] Feature AddLogin
    - [ ] Add security models
@@ -94,6 +93,7 @@
    - [ ] Add my likes route
    - [ ] Modify product list route (order by name or popularity)
 - [ ] Release
+   - [ ] Remove test routes
    - [ ] Add DB dump
    - [ ] Add Postman collection
    - [ ] Adjust readme and code version
