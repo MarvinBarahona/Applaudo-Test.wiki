@@ -32,6 +32,9 @@ npm run serve
 This will start the app using nodemon,so every time some file in the src folder changes, it will restart the app.
 
 
+***
+
+
 ## Load database
 You can find a [dump of the database in the repository](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/dump). In here, there's two folders: _import_ that contains only the data, and _restore_ the contains data and metadata to restore the database. 
 
@@ -60,11 +63,15 @@ mongoimport --db applaudo <<filename>> --drop
 ```
 
 This will load the content of the file into a collection in the applaudo database, name as the file. The --drop option clean the collection before importing the data (to avoid duplicated documents). _You should run this command for every file in the import folder_ to get all the data in this folder. 
-
+ 
 ### Compass
 In MongoDB Compass, you must create the database with the name _applaudo_ and all the colletions, named as every file in the [import folder](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/dump/import). 
 
 After this, use the option Collection->Import data, and select the matching file. _You should do this for every file in the import folder._
+
+
+***
+
 
 ## Postman collection
 [Postman](https://www.getpostman.com/) is a tool to 
@@ -73,4 +80,12 @@ In the [postman folder](https://github.com/MarvinBarahona/Applaudo-Test/tree/mas
 * applaudoTestLocal environment has the base URL pointing to localhost. 
 * applaudoTestHeroku environment points to the Heroku demo deploy base URL. 
 
-You must import at least on of this environments to use the postman collection later. To import, 
+You must import at least on of this environments to use the postman collection later.
+
+To import the environments and the collection, use the File->Import option (or the Import button in the Postman plugin). 
+
+![import-button](https://wrufua.bn.files.1drv.com/y4mfKZTeHz4Upvunx8KWV4HKdLdEuMxGJQbaYbGadNQgA7jSwReBmqkn2sOZ4FQ3Kk_B6UP1xRttypuqemSjUbXX13PGRaT3ZW1FYcwUNWrVH4MI-6-sgDp_ntt0AH2EHV3fQgCQWMgRTsOPnQW4HOiv8JSZR2NJKcIBk217srpScRbh21LyxiK50Dg8VgBjY4wU6LUtJMROCB3TB-peRBO-Q?width=312&height=174&cropmode=none)
+
+In here, you can "Import folder" and select the postman folder from the repository. Once you do this, you should see some notifications for importing two environments and one collection. You can select one environment and use the collection now. 
+
+![chooose-environment](https://wbufua.bn.files.1drv.com/y4m88vZ56bjzwOozxo6ZUKDPCpVqWSneApCH6p9xrVljrXGWoRvKpZoO1C8kPKXXGOdXvN_rmKaMpjclnkz2kk_h25FYb7UdSEjeIWMOy1K_b6uL4hQ0bJQi8Htq65u6sLsOO23Ssp_fdBfceePyic4UabFmymmz-ttVneGFyOsRROs8Y9Dlap136ou3ToUXwLWzPbolPNHbZZGpr3R1tTI0w?width=657&height=273&cropmode=none)
