@@ -3,7 +3,7 @@ All routes in the API uses the prefix _/api/{version}_, where version must be a 
 
 ***
 
-## About the API
+## Common behaviours 
 All the request, if success, returns a **request** key in the body of the response. This object contains: 
 ```json
 {
@@ -89,8 +89,24 @@ All of these request, if success, will have:
 ### DELETE request
 All these request, if success, will return status 204: No Content. 
 
+*** 
 
-### Error handling. 
+## API Auth
+The API uses the Authorizarion HTTP header to authenticate and authorize the user to use some of the routes. A user has authorization if his role has the permission to access to the route, [related in the database](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Database#security). 
+
+You should check which roles has the permission to access each route in the [API references](https://github.com/MarvinBarahona/Applaudo-Test/wiki/API-Reference)
+
+The Authorization header must contain the [JSON web token(JWT)](https://jwt.io/introduction/) obtained at the login.
+
+### Considerations: 
+1) The JWT *expired after 2 hours*. After this, you must obtain another JWT. 
+1) If you send a JWT the API will try to validate it, even if you're trying to access to a public (all users allowed) route. 
+1) Try to access via an expired or invalid token will return HTTP *status 401*. 
+1) Try to access with a valid token, but not with the right role, will return HTTP *status 403*.
+
+***
+
+## Error handling. 
 All request that has or require the Authorization header may return the following status:
 
 | Status | Cause                                                                              |
@@ -111,49 +127,8 @@ The errors response body will contain the **errors** key as an array of string m
 ```json
 {
    "errors": [
-      "Error 1 meesage", 
+      "Error 1 message", 
       "Error 2 message"
    ]
 }
 ```
-
-***
-  
-
-## Overall
-Here's an overall view of all the routes on the API: 
-
-### Test routes
-| Route                  | Name        | Description                             | Roles  |
-| ---------------------- | ----------- | --------------------------------------- | ------ |
-| _GET_ **/**            | Home        | Gets a greating message from the server | all    |
-| _GET_ **/test**        | Test        | Gets database dump data                 | all    |
-| _GET_ **/test/admin**  | Test admin  | Gets dump data only for admins          | admin  |
-| _GET_ **/test/client** | Test client | Gets dump data only for clients         | client |
-
-### Auth routes
-| Route                  | Name        | Description           | Roles         |
-| ---------------------- | ----------- | --------------------- | ------------- |
-| _POST_ **/login**      | Login       | Authenticate users    | all           |
-| _GET_ **/me**          | My Profile  | Get current user data | logged user   |
-
-### Products 
-| Route                             | Name           | Description                       | Roles |
-| --------------------------------- | -------------- | --------------------------------- | ----- |
-| _POST_ **/products**              | Create product | Create a new product              | admin |
-| _PATCH_ **/products/:productId**  | Update product | Update a product's stock or price | admin |
-| _DELETE_ **/products/:productId** | Delete product | Soft delete a product             | admin |
-| _GET_ **/product**                | List products  | Get a list of all active products | all   |
-
-### Purchase
-| Route                   | Name            | Description           | Roles         |
-| ----------------------- | --------------- | --------------------- | ------------- |
-| _POST_ **/purchases**   | Create purchase | Create a new purchase | logged user   |
-| _GET_ **/me/purchases** | My purchases    | Get my purchases      | logged user   |
-
-### Liking
-| Route                                   | Name           | Description      | Roles         |
-| -------------------------------------   | -------------- | ---------------- | ------------- |
-| _POST_ **/products/:productId/likes**   | Like product   | Like a product   | logged user   |
-| _DELETE_ **/products/:productId/likes** | Unlike product | Unlike a product | logged user   |
-| _GET_ **/me/likes**                     | My likes       | Get my likes     | logged user   |
