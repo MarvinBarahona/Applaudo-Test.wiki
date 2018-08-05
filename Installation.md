@@ -74,7 +74,7 @@ After this, use the option Collection->Import data, and select the matching file
 
 
 ## Postman collection
-[Postman](https://www.getpostman.com/) is a tool to 
+[Postman](https://www.getpostman.com/) is a tool mainly used to test APIs. 
 
 In the [postman folder](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/postman), there's is a folder named _environments_. This [postman environments](https://www.getpostman.com/docs/v6/postman/environments_and_globals/manage_environments) are use to have the same collection but with differents API base URL: 
 * applaudoTestLocal environment has the base URL pointing to localhost. 
