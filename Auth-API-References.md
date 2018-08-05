@@ -4,9 +4,9 @@
 POST /api/v1/login
 ```
 
-Authenticate users, using a username and password. If successful, it will return a JWT to be use to authenticate in future requests. *Set this token in the Authorization header of the future request*.
+Authenticate users, using a username and password. If successful, it will return a JWT to be use to authenticate in future requests. **Set this token in the Authorization header of the future request.**
 
-Request body: 
+* Request body: 
 ```json
 {
    "username": "your_username",
@@ -14,7 +14,7 @@ Request body:
 }
 ```
 
-Response if success:
+* Success response:
 ```json
 HTTP status 200
 
@@ -30,7 +30,7 @@ HTTP status 200
 }
 ```
 
-Failure responses: 
+* Failure responses: 
 
 | Status | Reason                                     |
 | ------ | ------------------------------------------ |
@@ -45,12 +45,11 @@ Failure responses:
 ```http
 GET /api/v1/me
 ```
-
 _no pagination, no sortable, no filtering, no field selection_
 
-Gets the data of the current user. You need a token to use this route. 
+Gets the data of the current user. **You need a token to use this route.**
 
-Response if success:
+* Success response:
 ```json
 HTTP status 200
 
