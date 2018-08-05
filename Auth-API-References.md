@@ -14,12 +14,12 @@ The Authorization header must contain the [JSON web token(JWT)](https://jwt.io/i
 ***
 
 ### Login
-** Not implemented yet **
+*Not implemented yet*
 ```http
 POST /api/v1/login
 ```
 
-Authenticate users, using a username and password. If successful, it will return a JWT to be use to authenticate in future requests. ** Set this token in the Authorization header of the future request **.
+Authenticate users, using a username and password. If successful, it will return a JWT to be use to authenticate in future requests. *Set this token in the Authorization header of the future request*.
 
 Request body: 
 ```json
@@ -56,7 +56,7 @@ Failure responses:
 ***
 
 ### My Profile
-** Not implemented yet **
+*Not implemented yet*
 ```http
 GET /api/v1/me
 ```
