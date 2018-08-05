@@ -5,6 +5,6 @@ The login involved two major design consideration:
 
 ## Auth process
 The auth process triggers on every request: 
-1) [Authenticate the user], to know what role does he has in the system (admin, client or anonymous)
+1) [Authenticate the user](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Main-functions#auth-middleware), to know what role does he has in the system (admin, client or anonymous)
 1) Check if the [role of the user has permission](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Database#security) to access the requested route. 
 1) [Allow or denied](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Auth-API-References#considerations) the access. 
