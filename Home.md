@@ -14,6 +14,7 @@ Welcome to the Applaudo-Test wiki! Here you can find information about:
    * [Main functions](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Main-functions)
 * **API References**
    * [Overall](https://github.com/MarvinBarahona/Applaudo-Test/wiki/API-Reference)
+   * [All routes](https://github.com/MarvinBarahona/Applaudo-Test/wiki/All-API-Reference)
    * [Test](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Test-API-Reference)
    * [Auth](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Auth-API-References)
    * [Products](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Products-API-References)
