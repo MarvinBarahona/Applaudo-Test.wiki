@@ -1,5 +1,5 @@
-Welcome to the Applaudo-Test wiki! Here you can find info about: 
 
+* [Home](https://github.com/MarvinBarahona/Applaudo-Test/wiki)
 * **Project**
    * [About](https://github.com/MarvinBarahona/Applaudo-Test/wiki/About-the-project)
    * [Requirements](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Requirements)
@@ -8,10 +8,11 @@ Welcome to the Applaudo-Test wiki! Here you can find info about:
    * [Security](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Security)
    * [Database](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Database)
 * **Code**
-   * [Technologies](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Main-technologies-and-packages)
    * [Installation](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Installation)
    * [Changelog](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Changelog)
-* **API References**</span>
+   * [Technologies](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Main-technologies-and-packages)
+   * [Main functions](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Main-functions)
+* **API References**
    * [Overall](https://github.com/MarvinBarahona/Applaudo-Test/wiki/API-Reference)
    * [Auth](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Auth-API-References)
    * [Products](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Products-API-References)
