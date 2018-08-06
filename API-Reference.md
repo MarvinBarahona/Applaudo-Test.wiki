@@ -20,14 +20,20 @@ All the request, if success, returns a **request** key in the body of the respon
 ### GET requests
 All GET request will provide the data in a **data** key in the response body. Additionally, the response body will contain: 
 
-* **pagination** key, if paginated. Example: 
+#### Pagination
+If pagination is supported, you can use *page* and *page_size* options:
+```http
+GET /api/v1/example?page=1&page_size=10
+```
+ 
+* **pagination** key in response, if paginated. Example: 
 ```json
 {
    "..."
    "pagination": {
       "current": 1,
       "pages": 10,
-      "size": 20, 
+      "size": 10, 
       "next": "/api/v1/next/path?page=2",
       "previous": "" 
    }, 
@@ -35,39 +41,67 @@ All GET request will provide the data in a **data** key in the response body. Ad
 }
 ```
 
-* **sorted** key, if sorted. Example: 
+#### Sorting
+If sortable, you can use *sort* and *sort_order* options:
+```http
+GET /api/v1/example?sort=field1;field2&sort_order=DESC;ASC
+```
+
+* **sorted** key in response, if sorted. Example: 
 
 ```json
 {
    "..."
    "sorted": [
       {
-         "by": "field",
-         "order": "ASC|DESC"
+         "by": "field1",
+         "order": "DESC"
+      },
+      {
+         "by": "field2",
+         "order": "ASC"
       }
    ], 
    "..."
 }
 ```
 
-* **filters** key, if filtered. Example: 
+#### Filtering
+If filters are supported, you can use *filter*, *filter_value* and *filter_type* options:
+```http
+GET /api/v1/example?filter=field1;field2&filter_value=12;example&filter_type=equal;contains
+```
+
+* **filters** key in response, if filtered. Example: 
 
 ```json
 {
    "..."
    "filters": [
       {
-         "field": "fieldname",
-         "value": "value_chosen",
-         "type": "contain|equal|greater|...."
+         "field": "field1",
+         "value": 12,
+         "type": "equal"
+      },
+      {
+         "field": "field2",
+         "value": "example",
+         "type": "contains"
       }
    ], 
    "..."
 }
 ```
 
+#### Field selection
+If field selection is supported, you can use *include* and *exclude* options:
+```http
+GET /api/v1/example?include=field1&exclude:field2
+```
+Include fields are added to defaults fields, and exclude fields are removed from defaults fields. 
 
-* **select** key, if field selected. Example: 
+
+* **select** key in response, if field selected. Example: 
 
 ```json
 {
