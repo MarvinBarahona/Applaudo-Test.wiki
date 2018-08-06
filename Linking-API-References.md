@@ -7,9 +7,7 @@ Like a product. **You need a token to use this route**
 
 * Request body: 
 ```json
-{
-
-}
+{ }
 ```
 
 * Success response: 
