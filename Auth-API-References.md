@@ -1,5 +1,4 @@
 ### Login
-*Not implemented yet*
 ```http
 POST /api/v1/login
 ```
@@ -41,7 +40,6 @@ HTTP status 200
 ***
 
 ### My Profile
-*Not implemented yet*
 ```http
 GET /api/v1/me
 ```
