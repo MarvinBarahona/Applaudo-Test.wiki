@@ -40,10 +40,10 @@
 
 ## Part 3: Code 
 ### 3.1 Security (v0.1.0)
-- [ ] Feature PrepareCode
-   - [ ] Add API versioning
+- [x] Feature PrepareCode
+   - [x] Add API versioning
 - [ ] Feature AddLogin
-   - [ ] Add security models
+   - [x] Add security models
    - [ ] Add jwt
    - [ ] Add login route
    - [ ] Add profile route
