@@ -33,10 +33,10 @@
 - [x] Security DB model
 - [x] API routes
 - [x] Business DB model
-- [ ] Add pages to wiki
+- [x] Add pages to wiki
    - [x] Database models
    - [x] Security references
-   - [ ] API references
+   - [x] API references
 
 ## Part 3: Code 
 ### 3.1 Security (v0.1.0)
@@ -110,8 +110,9 @@
    - [ ] Get products (paginated)
    - [ ] Search product by name
 
-## Future changes (ToDo list, for API version v1.1)
+## Future changes (ToDo list, improves in API v1)
 * Add files structure to wiki
 * Route to get log of the shopping (for admin)
 * Route to get log of products changes (for admin)
 * Superadmin (users management) 
+* Add more get options. 
