@@ -1,3 +1,9 @@
+## v0.1.0 Security
+* Adding API versioning
+* Adding Login route
+* Adding My Profile route (and security middleware)
+* Adding Test Security routes
+
 ## v0.0.2 Fixing database dump
 * Adding database restore files; changing the import files into the dump/import folder. 
 
