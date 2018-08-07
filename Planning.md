@@ -42,24 +42,24 @@
 ### 3.1 Security (v0.1.0)
 - [x] Feature PrepareCode
    - [x] Add API versioning
-- [ ] Feature AddLogin
+- [x] Feature AddLogin
    - [x] Add security models
-   - [ ] Add jwt
-   - [ ] Add login route
-   - [ ] Add profile route
-- [ ] Feature TestSecurity
-   - [ ] Add security middleware
-   - [ ] Add a route per role to test security
-- [ ] Release
-   - [ ] Add DB dump
-   - [ ] Add Postman collection
-   - [ ] Adjust readme and code version
+   - [x] Add jwt
+   - [x] Add login route
+   - [x] Add profile route
+- [x] Feature TestSecurity
+   - [x] Add security middleware
+   - [x] Add a route per role to test security
+- [x] Release
+   - [x] Add DB dump
+   - [x] Add Postman collection
+   - [x] Adjust readme and code version
 - [ ] Adjust wiki: 
-   - [ ] API references
+   - [x] API references
    - [ ] Packages
    - [ ] Changelog
-   - [ ] Planning
-   - [ ] Requirements
+   - [x] Planning
+   - [x] Requirements
 
 ### 3.2 Product management (v0.2.0)
 - Feature CreateDeleteProduct
