@@ -54,10 +54,10 @@
    - [x] Add DB dump
    - [x] Add Postman collection
    - [x] Adjust readme and code version
-- [ ] Adjust wiki: 
+- [x] Adjust wiki: 
    - [x] API references
-   - [ ] Packages
-   - [ ] Changelog
+   - [x] Packages
+   - [x] Changelog
    - [x] Planning
    - [x] Requirements
 
