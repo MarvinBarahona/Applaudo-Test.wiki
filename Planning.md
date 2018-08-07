@@ -62,15 +62,15 @@
    - [x] Requirements
 
 ### 3.2 Product management (v0.2.0)
-- Feature CreateDeleteProduct
-   - [ ] Add business models
-   - [ ] Add product creation route
-   - [ ] Add product delete route
-- Feature UpdateProduct
-   - [ ] Add product update route
-   - [ ] Add product updates log
-- Feature GetProducts
-   - [ ] Add product list route (pagination, search by name)
+- [x] Feature CreateDeleteProduct
+   - [x] Add business models
+   - [x] Add product creation route
+   - [x] Add product delete route
+- [x] Feature UpdateProduct
+   - [x] Add product update route
+   - [x] Add product updates log
+- [ ] Feature GetProducts
+   - [x] Add product list route (pagination, search by name)
    - [ ] Modify product list route (expand info if admin)
 - [ ] Release
    - [ ] Add DB dump
