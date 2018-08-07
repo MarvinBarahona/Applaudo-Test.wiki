@@ -6,6 +6,8 @@ Clone or download the project. In the project folder, run the next command:
 npm install
 ```
 
+**Note:** If the bcrypt package failt to install, [check this site](https://github.com/kelektiv/node.bcrypt.js/wiki/Installation-Instructions)
+
 
 ### Environment variables
 Now, you need to set the environment variables in a file call ".env". You can just duplicate the sample.env file, rename it as just '.env' and use the default values; or you can set in here the values you need to change:
@@ -13,6 +15,7 @@ Now, you need to set the environment variables in a file call ".env". You can ju
 * PORT: port to run the app. Default is 4000.
 * DB_URI: MongoDB connection URI. Default is localhost:27017.
 * DB_NAME: Database name. Default is "applaudo".
+* APP_SECRET: secret to sign Json Web Tokens. You can set your own. Default is "applaudo-test".
 
 
 ### Start the app
@@ -89,3 +92,8 @@ To import the environments and the collection, use the File->Import option (or t
 In here, you can "Import folder" and select the postman folder from the repository. Once you do this, you should see some notifications for importing two environments and one collection. You can select one environment and use the collection now. 
 
 ![chooose-environment](https://wbufua.bn.files.1drv.com/y4m88vZ56bjzwOozxo6ZUKDPCpVqWSneApCH6p9xrVljrXGWoRvKpZoO1C8kPKXXGOdXvN_rmKaMpjclnkz2kk_h25FYb7UdSEjeIWMOy1K_b6uL4hQ0bJQi8Htq65u6sLsOO23Ssp_fdBfceePyic4UabFmymmz-ttVneGFyOsRROs8Y9Dlap136ou3ToUXwLWzPbolPNHbZZGpr3R1tTI0w?width=657&height=273&cropmode=none)
+
+The collection is configure to user OAuth2 via Authorization header. You must set the token in the 'Collection Edit' window: 
+![postman-set-token](https://vhwe2w.bn.files.1drv.com/y4ma2NlOJHr_ogx5wDVD9fse0lytl_XO0ejkEpxvuJa7jXqvZdbthrwCZHaF5Dfe18BjpuVKzM1BxOEgsPCdqKJKncKC5y4cwKlfAyC-pVXJ9_FeL9lcV5k_MUdbsZnQ7FDxAp4oDyZJUVbWp5A3-CXUcX0GikY7kQF0gQZCShsPqjRN42xume_nZhobNX2RAN7OWLN8R8e9w7x6sv6YviVEQ?width=804&height=409&cropmode=none)
+
+**Note:** [The token expires](https://github.com/MarvinBarahona/Applaudo-Test/wiki/API-Reference#considerations), you may have to change this token often. 
