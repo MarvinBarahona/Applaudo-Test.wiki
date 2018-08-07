@@ -1,7 +1,7 @@
-## v0.1.1 Adding Test users credentials
+## v0.1.1 Adding test users credentials
 * Adding the credentials of the test users into the Login route in Postman collection.
 
-## v0.1.0 Adding Security
+## v0.1.0 Adding security
 * Adding API versioning
 * Adding Login route
 * Adding My Profile route (and security middleware)
