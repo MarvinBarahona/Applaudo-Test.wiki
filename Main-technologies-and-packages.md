@@ -15,6 +15,10 @@ Another middleware set to Express is **morgan**, that prints in the console a lo
 
 To manage environments variables in a secret file, one of the best options y place it in a .env file and the package **dotenv**. This simple file store sensitive data of the app, such as database connections. 
 
+To store the passwords in the database, the strings are encrypted using **bcrypt**. In the login process, the same package is use to compare validate the password. 
+
+If the password match, the user get a token to authenticate and authorize himself in the following request. To sign and decode the tokens, the app uses **jsonwebtoken** package. 
+
 ## Dev dependencies
 If you want, you can start the app locally by following the [installation guide](https://github.com/MarvinBarahona/Applaudo-Test/wiki/Installation)
 
@@ -32,4 +36,6 @@ This project is currently develop in:
 * [body-parser](https://www.npmjs.com/package/body-parser) 1.18.3
 * [morgan](https://www.npmjs.com/package/morgan) 1.9.0
 * [dotenv](https://www.npmjs.com/package/dotenv) 6.0.0
+* [bcrypt](https://www.npmjs.com/package/bcrypt) 3.0.0
+* [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken) 8.3.0
 * [nodemon](https://www.npmjs.com/package/nodemon) 1.18.3
