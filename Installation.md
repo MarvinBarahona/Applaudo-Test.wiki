@@ -48,21 +48,21 @@ To restore the database, we use the [mongorestore tool](https://docs.mongodb.com
 Here's a example of how to import with each of two import options above and one on how to restore. 
 
 ### mongorestore
-Like mongoimport, mongorestore is a command line tool installed with MongoDB server; but, unlike mongoimport, this restore the state of collection (data and metadata). It also support restoring multiple collections at once. Go to the [restore folder](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/dump/restore) and run the command: 
+Like mongoimport, mongorestore is a command line tool installed with MongoDB server; but, unlike mongoimport, this restore the state of collection (data and metadata). It also support restoring multiple collections at once. On the project root, run the command: 
 
 ```
-mongorestore --db applaudo ./ --drop
+mongorestore --db applaudo dump/restore --drop
 ```
 
-This will load all the data from this folder into the database applaudo. Again, the --drop option clean the database before restoring. 
+This will load all the data from this folder into the database applaudo. The --drop option clean the database before restoring. 
 
 ### mongoimport
 mongoimport is a command line tool installed with MongoDB Server. In linux SO, it's in the mongodb-org-tools packages.
 
-To import data to the database, run the next command inside the [import folder](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/dump/import): 
+To import data to the database, run the next command in the project root: 
 
 ```
-mongoimport --db applaudo <<filename>> --drop
+mongoimport --db applaudo dump/import/<<filename>> --drop
 ```
 
 This will load the content of the file into a collection in the applaudo database, name as the file. The --drop option clean the collection before importing the data (to avoid duplicated documents). _You should run this command for every file in the import folder_ to get all the data in this folder. 
