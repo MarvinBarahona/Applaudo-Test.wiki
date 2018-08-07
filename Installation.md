@@ -27,12 +27,16 @@ npm run start
 You should now see the next messages in the console:
 ![console message](https://vxufua.bn.files.1drv.com/y4mnhNPr0OM3JLo7Bi00xWjqIYKVWDOlx6c4Gxaw86Lsy-Dn9M5JU7mSeo6EvD7vsxkTSRBK5fEPvwOEK1SMkQIZmSTXVC5vDkC6ELauOGve2KABv2PjuEszjz8g2C9Kr87LEbj1dPdQQKfgc4wBQAcER0N_45qgqMy3fq-vS5Ns-ncws9b_gObhmy-yXPxvLh9ZUzhDuJ8q5zQ4Clal-xlpQ?width=817&height=177&cropmode=none)
 
+
+### Development
 Another way to start the API is by the command: 
 ```
 npm run serve
 ```
 
 This will start the app using nodemon,so every time some file in the src folder changes, it will restart the app.
+
+The repository use [Git Flow](https://github.com/nvie/gitflow) if you want to add new features, please init git flow in your local project (with all the defaults values). Also, track the remote develop branch. 
 
 
 ***
@@ -97,3 +101,9 @@ The collection is configure to user OAuth2 via Authorization header. You must se
 ![postman-set-token](https://vhwe2w.bn.files.1drv.com/y4ma2NlOJHr_ogx5wDVD9fse0lytl_XO0ejkEpxvuJa7jXqvZdbthrwCZHaF5Dfe18BjpuVKzM1BxOEgsPCdqKJKncKC5y4cwKlfAyC-pVXJ9_FeL9lcV5k_MUdbsZnQ7FDxAp4oDyZJUVbWp5A3-CXUcX0GikY7kQF0gQZCShsPqjRN42xume_nZhobNX2RAN7OWLN8R8e9w7x6sv6YviVEQ?width=804&height=409&cropmode=none)
 
 **Note:** [The token expires](https://github.com/MarvinBarahona/Applaudo-Test/wiki/API-Reference#considerations), you may have to change this token often. 
+
+### Test users
+Test users' credentials are specified in the description of the Login route in the collection.
+
+![postman-test-users](https://vxwe2w.bn.files.1drv.com/y4mGi6hWPUthQYQlulFGhC4NlHPH6h1Bul9VWlnRwtwqew2hIUPdw7ANS5pMLhPuWp2W087sSjUKyH_QUXyO8TWEHxtK2v8MnZRim4zTGMtnP1OSqu0dwVJpC644nMsUVAkfBQloVBTJ2whCTkdIeHfcunZmVnR83v23emSUwS_PBi2Lx6at_hH-fjesI8k5bR3Ya8XZS6lZ-iqTDgYUHsbXw?width=481&height=547&cropmode=none)
+
