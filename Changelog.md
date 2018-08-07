@@ -1,4 +1,4 @@
-## v0.1.0 Security
+## v0.1.0 Adding Security
 * Adding API versioning
 * Adding Login route
 * Adding My Profile route (and security middleware)
