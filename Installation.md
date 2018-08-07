@@ -68,9 +68,9 @@ mongoimport --db applaudo <<filename>> --drop
 This will load the content of the file into a collection in the applaudo database, name as the file. The --drop option clean the collection before importing the data (to avoid duplicated documents). _You should run this command for every file in the import folder_ to get all the data in this folder. 
  
 ### Compass
-In MongoDB Compass, you must create the database with the name _applaudo_ and all the colletions, named as every file in the [import folder](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/dump/import). 
+In MongoDB Compass, you must create the database with the name _applaudo_ and all the colletions, named as every file in the [import folder](https://github.com/MarvinBarahona/Applaudo-Test/tree/master/dump/import). If you have created a collection of the folder previously, drop it and create it again to ensure you have the right documents in the collection. 
 
-After this, use the option Collection->Import data, and select the matching file. _You should do this for every file in the import folder._
+After this, use the option Collection->Import data, and select the matching file. _You should do this for every file in the import folder._ 
 
 
 ***
