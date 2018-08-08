@@ -108,9 +108,9 @@ _**paginated, sortable (pending), filtering, field selection**_
 Get all the active products. **You don't need a token to use this route**
 
    * Pagination: page size from 5 to 20. Default page size is 5 and default page is 1.  
-   * Sort by: name or *popularity (likes) (pending)* 
-   * Filtering by: name contains <<string>>; active equal <<boolean>> (for admins only) 
-   * Field selection: include stock (for admins only), *exclude popularity (pending).* 
+   * Sort by: name or popularity (likes)
+   * Filtering by: name contains _string_; active equal _boolean__ (for admins only) 
+   * Field selection: include stock (for admins only), **exclude popularity (pending).**
 
 * Success response: 
 ```json
