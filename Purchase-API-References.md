@@ -1,14 +1,13 @@
 ### Create purchase
 _Not implemented yet_
 ``` http
-POST /api/v1/purchases
+POST /api/v1/products/:productId/purchase
 ```
 Buy a product. **You need a token to use this route**
 
 * Request body: 
 ```json
 {
-   "productId": "product_id",
    "quantity": 2
 }
 ```
