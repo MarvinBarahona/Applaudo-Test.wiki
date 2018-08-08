@@ -18,7 +18,9 @@ All the request, if success, returns a **request** key in the body of the respon
 ```
 
 ### GET requests
-All GET request will provide the data in a **data** key in the response body. Additionally, the response body will contain: 
+All GET request will provide the data in a **data** key in the response body. If the data is an array, there will be a **data_size** key with the data array length. 
+
+Additionally, the response body will contain: 
 
 #### Pagination
 If pagination is supported, you can use *page* and *page_size* options:
@@ -119,6 +121,8 @@ All of these request, if success, will have:
 * **entity** key with the entity object created or updated; and important related data. 
 * **get** key with the route to get the single entity created or updated, if exists. 
 * **list** key with the route to get all the entities, if exists. 
+* **delete** key with the route to delete the entity, if exists.
+* **patch**, **put** key to update the entity, if exists. (Not set if the current request is PATCH or PUT, respectively) 
 
 ### DELETE request
 All these request, if success, will return status 204: No Content. 
