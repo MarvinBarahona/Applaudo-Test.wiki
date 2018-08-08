@@ -1,3 +1,16 @@
+## v0.2.0 Adding product management
+* Adding Create Product route
+* Adding Delete Product route
+* Adding Update Product route
+* Adding List Products route 
+   * Pagination
+   * Search by name
+   * Admin options to get products' stock and filter inactive products
+* Saving log in the database each time a product is: 
+  * created
+  * deleted
+  * updated
+
 ## v0.1.1 Adding test users credentials
 * Adding the credentials of the test users into the Login route in Postman collection.
 
