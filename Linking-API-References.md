@@ -28,6 +28,7 @@ HTTP status 200
 | Status | Reason                                         |
 | ------ | ---------------------------------------------- |
 | 404    | Product not found                              |
+| 422    | Product already liked                          |
 
 
 ***
