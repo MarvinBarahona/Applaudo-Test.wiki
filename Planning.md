@@ -46,9 +46,9 @@
    - [x] Add security models
    - [x] Add jwt
    - [x] Add login route
+   - [x] Add security middleware
    - [x] Add profile route
 - [x] Feature TestSecurity
-   - [x] Add security middleware
    - [x] Add a route per role to test security
 - [x] Release
    - [x] Add DB dump
@@ -69,19 +69,20 @@
 - [x] Feature UpdateProduct
    - [x] Add product update route
    - [x] Add product updates log
-- [ ] Feature GetProducts
+- [x] Feature GetProducts
    - [x] Add product list route (pagination, search by name)
-   - [ ] Modify product list route (expand info if admin)
-- [ ] Release
-   - [ ] Add DB dump
-   - [ ] Add Postman collection
-   - [ ] Adjust readme and code version
-- [ ] Adjust wiki: 
-   - [ ] API references
-   - [ ] Packages
-   - [ ] Changelog
-   - [ ] Planning
-   - [ ] Requirements
+   - [x] Modify product list route (expand info if admin)
+   - [x] Adding product creation and delete to logs. 
+- [x] Release
+   - [x] Add DB dump
+   - [x] Add Postman collection
+   - [x] Adjust readme and code version
+- [x] Adjust wiki: 
+   - [x] API references
+   - [x] Packages
+   - [x] Changelog
+   - [x] Planning
+   - [x] Requirements
 
 ### 3.3 Shopping and liking (v1.0.0)
 - Feature Shopping
