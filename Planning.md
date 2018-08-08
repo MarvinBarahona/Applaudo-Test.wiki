@@ -85,10 +85,10 @@
    - [x] Requirements
 
 ### 3.3 Shopping and liking (v1.0.0)
-- Feature Shopping
-   - [ ] Add shop creation route
-   - [ ] Add my shops route
-- Feature Liking
+- [x] Feature Shopping
+   - [x] Add shop creation route
+   - [x] Add my shops route
+- [ ] Feature Liking
    - [ ] Add like route
    - [ ] Add unlike route
    - [ ] Add my likes route
