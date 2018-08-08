@@ -1,7 +1,7 @@
 ## Overall
 The next picture shows the overall database model: 
 
-![database-overall](https://xbufua.bn.files.1drv.com/y4mfk1byrD0EzckyhNSgLRh-rVJN1xk0SPUd_eM0N9fjDgjDtDxUXRA66sxqEtXQfoLVf7r1LBtK7nX5MGrKL1QHq7-X8luqN9_4EDpUdGofV3gvbDxbNy455Ys8xe6PRYeLDEbN7_voLe2I209H1eISE7DbJbmVH9i0RNVWNKucEn7eANf-C9doO5-fBVKpvuxPNmh0UgOyCuvVr-p5x-CrA?width=992&height=765&cropmode=none)
+![database-overall](https://xbufua.bn.files.1drv.com/y4m_rb-fvxX1O3ymd481wk5cVJxdaFQ2B-BJz2ZAXDEGOccfXilYVROEv27hVfrQD2ty6YupbXv5YigA3psOuufHrtKBkIXVk9wehjRYUcH5rBP4L9lsysfpwdh4Dd2_r4aTTvcOiMgjA0yihm31mgOWjsw-UzRmx6_y4b_rFDAtSPhFfXCjEFkH3vs-n6R5WrU1FM0UZJoPkB4PwBM7f6dtg?width=992&height=765&cropmode=none)
 
 As this is a Document Oriented Database, the relations between entities may be implemented as "referenced" separate entities, or "embedded" an entity into another. To get a full explanation, the model is divided in two parts: Security and Business. 
 
@@ -18,15 +18,17 @@ As this is a Document Oriented Database, the relations between entities may be i
 ***
 
 ## Business
-![database-business](https://vbwe2w.bn.files.1drv.com/y4mzbsRpMuG5mvl-WAUg2ALGdkowgZMtWxUiR2zhrhmZC39kxod-WzVHYJY-A2lWQnJxRLWi5isMTcMtYOaa2LzGcCAPAwQj39KfXbQtc2u4fj4-YAl8uWtcxq1pe5TJvNer70D7lzuQZhT1s47qLb4WiocTjJ5crJejzzdVOmRN00RCrNZrmf0xzU4LfEKOUbwD88gMC2u-uq4ywVeWl6aPQ?width=880&height=666&cropmode=none)
+![database-business](https://vbwe2w.bn.files.1drv.com/y4mQxaM2cuB44DQcAwwaueV6Gkjjku6BeMp83aM7hPW5O2uSbq7FHXwcwFotOIU9UL6IQBNJ2IO3T1D3SuPrM3hxcnUMjYtobB0vEoG3Bo11GPVqoP9l8fnLpAv6IRcXvY-yy2kkL9VLj2UdD_ZBrZWKiJKaJ9VVwE1Ti50xh38wN81_PcvSZk4juecJrQy_H5WtXPqM0PGb1kSdsvA-K14Xw?width=880&height=666&cropmode=none)
 
 ### Products
 * Each _Product_ is identified by a name and a description. 
 * The price and the stock are integers. The price is given in cents, avoiding the use or float number with two decimals. 
 * The product entity has soft deletion, using the attribute active. 
+* The likes to the product are counted by the popularity attribute. This is use for querying by popularity. 
 
 ### Product Log
 * Every transaction involving a product it logged into with the _Product Log_ entity. It has a type, that could be: 
+   * Create: some user create the product.
    * Update: some user change the stock or the price of the product. 
    * Delete: some user deleted the product (set active to false)
    * Purchase: some user buy this product. 
