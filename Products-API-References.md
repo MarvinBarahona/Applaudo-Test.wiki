@@ -1,5 +1,4 @@
 ### Create Product
-_Not implemented yet_
 ``` http
 POST /api/v1/products
 ```
@@ -22,7 +21,7 @@ HTTP status 200
 {
    "..."
    "entity": {
-      "id": "product_id",
+      "_id": "product_id",
       "name": "product name",
       "description": "product description", 
       "price": 100,
@@ -40,8 +39,7 @@ HTTP status 200
 
 ***
 
-### Update Product 
-_Not implemented yet_
+### Update Product
 ``` http
 PATCH /api/v1/products/:productId
 ```
@@ -51,7 +49,7 @@ Update the stock or price of a product. **You need an admin token to use this ro
 ```json
 {
    "price": 100 "(optional)",
-   "stock": 20 "(optional)"
+   "stock": 20 "(optional, could be zero)"
 }
 ```
 
@@ -62,7 +60,7 @@ HTTP status 200
 {
    "..."
    "entity": {
-      "id": "product_id",
+      "_id": "product_id",
       "name": "product name",
       "description": "product description", 
       "price": 100,
@@ -76,17 +74,16 @@ HTTP status 200
 
 | Status | Reason                                         |
 | ------ | ---------------------------------------------- |
-| 404    | Product not found                              |
+| 404    | Product not found (inactive)                   |
 | 400    | Wrong parameter in the request body            |
 
 ***
 
 ### Delete Product
-_Not implemented yet_
 ``` http
 DELETE /api/v1/products/:productId
 ```
-Soft delete a product. **You need an admin token to use this route**
+Soft delete a product. You can only delete product if the stock is 0.  **You need an admin token to use this route**
 
 * Success response: 
 ```json
@@ -97,23 +94,23 @@ HTTP status 204
 
 | Status | Reason                                         |
 | ------ | ---------------------------------------------- |
-| 404    | Product not found                              |
+| 404    | Product not found (inactive)                   |
+| 422    | If stock is greater than 0                     |
 
 ***
 
 ### List Products
-_Not implemented yet_
 ``` http
 GET /api/v1/products
 ```
-_**paginated (pending), sortable (pending), filtering (pending), field selection (pending)**_
+_**paginated, sortable (pending), filtering, field selection**_
 
 Get all the active products. **You don't need a token to use this route**
 
-   * Pagination: page size from 5 to 20. 
-   * Sort by: name or popularity (likes) 
-   * Filtering by: name contains.
-   * Field selection: include stock (for admins only), exclude popularity. 
+   * Pagination: page size from 5 to 20. Default page size is 5 and default page is 1.  
+   * Sort by: name or *popularity (likes) (pending)* 
+   * Filtering by: name contains <<string>>; active equal <<boolean>> (for admins only) 
+   * Field selection: include stock (for admins only), *exclude popularity (pending).* 
 
 * Success response: 
 ```json
@@ -133,3 +130,11 @@ HTTP status 200
    "..."
 }
 ```
+
+
+* Failure responses: 
+
+| Status | Reason                                         |
+| ------ | ---------------------------------------------- |
+| 400    | Invalid query options                          |
+| 422    | Invalid page size                              |
