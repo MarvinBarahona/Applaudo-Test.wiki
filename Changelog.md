@@ -1,3 +1,14 @@
+## v1.0.0 Shopping and liking
+* Adding Purchase Product route
+* Adding Like Product route
+* Adding Unlike Product route
+* Adding My Purchases route
+* Adding My Likes route
+* Modifying List Products route 
+   * Adding "popularity" to default product fields
+   * Possibility to exclude the popularity field
+   * Sorting by name and popularity
+
 ## v0.2.0 Adding product management
 * Adding Create Product route
 * Adding Delete Product route
