@@ -88,22 +88,22 @@
 - [x] Feature Shopping
    - [x] Add shop creation route
    - [x] Add my shops route
-- [ ] Feature Liking
-   - [ ] Add like route
-   - [ ] Add unlike route
-   - [ ] Add my likes route
-   - [ ] Modify product list route (order by name or popularity)
-- [ ] Release
-   - [ ] Remove test routes
-   - [ ] Add DB dump
-   - [ ] Add Postman collection
-   - [ ] Adjust readme and code version
-- [ ] Adjust wiki: 
-   - [ ] API references
-   - [ ] Packages
-   - [ ] Changelog
-   - [ ] Planning
-   - [ ] Requirements
+- [x] Feature Liking
+   - [x] Add like route
+   - [x] Add unlike route
+   - [x] Add my likes route
+   - [x] Modify product list route (order by name or popularity)
+- [x] Release
+   - [ ] ~~Remove test routes~~
+   - [x] Add DB dump
+   - [x] Add Postman collection
+   - [x] Adjust readme and code version
+- [x] Adjust wiki: 
+   - [x] API references
+   - [x] Packages
+   - [x] Changelog
+   - [x] Planning
+   - [x] Requirements
 
 ## Front end Demo
 - [ ] Add front-end folder and init Angular project
