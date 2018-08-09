@@ -1,7 +1,6 @@
 ### Create purchase
-_Not implemented yet_
 ``` http
-POST /api/v1/products/:productId/purchase
+POST /api/v1/products/:productId/purchases
 ```
 Buy a product. **You need a token to use this route**
 
@@ -19,9 +18,18 @@ HTTP status 200
 {
    "..."
    "entity": {
-      "productId": "product_id",
-      "quantity": 2,
-      "total": 20
+      "purchase":{
+         "price": 10,
+         "quantity": 2,
+         "total": 20
+      },
+      "product": {
+         "_id": "123",
+         "name": "product_name",
+         "description": "product description",
+         "price": 10,
+         "popularity": 0
+      }
    },
    "..."
 }
@@ -38,7 +46,6 @@ HTTP status 200
 ***
 
 ### My purchases
-_Not implemented yet_
 ``` http
 GET /api/v1/me/purchases
 ```
@@ -53,9 +60,17 @@ HTTP status 200
 {
    "..."
    "data": [
-      {
-         "id": "product_id",
-         "name": "product name"
+      "purchase":{
+         "price": 10,
+         "quantity": 2,
+         "total": 20
+      },
+      "product": {
+         "_id": "123",
+         "name": "product_name",
+         "description": "product description",
+         "price": 10,
+         "popularity": 0
       }
    ],
    "..."
