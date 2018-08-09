@@ -1,3 +1,10 @@
+## v1.0.1 Fixing deleted product bug
+* The following will produce a 404 response: 
+   * Purchase inactive product 
+   * Like inactive product
+   * Unlike inactive product
+* The inactive product won't be display in the My Likes route
+
 ## v1.0.0 Shopping and liking
 * Adding Purchase Product route
 * Adding Like Product route
