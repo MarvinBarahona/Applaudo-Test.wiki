@@ -49,7 +49,7 @@ HTTP status 200
 ``` http
 GET /api/v1/me/purchases
 ```
-_ no pagination, no sortable, no filtering, no field selection _ 
+_no pagination, no sortable, no filtering, no field selection_ 
 
 Get all the purchases of the current user. **You need a token to use this route**
 
