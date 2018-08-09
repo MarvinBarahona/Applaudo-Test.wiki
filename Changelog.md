@@ -1,3 +1,6 @@
+## v1.0.2 Fixing bug
+* Fixed error of already like a product when it has a like from another user
+
 ## v1.0.1 Fixing deleted product bug
 * The following will produce a 404 response: 
    * Purchase inactive product 
