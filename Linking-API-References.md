@@ -32,7 +32,7 @@ HTTP status 200
 
 | Status | Reason                                         |
 | ------ | ---------------------------------------------- |
-| 404    | Product not found                              |
+| 404    | Product not found (deleted)                    |
 | 422    | Product already liked                          |
 
 
@@ -51,7 +51,7 @@ HTTP status 204
 
 | Status | Reason                                         |
 | ------ | ---------------------------------------------- |
-| 404    | Like or product not found                      |
+| 404    | Like or product not found (deleted)            |
 
 ***
 
