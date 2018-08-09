@@ -60,18 +60,20 @@ HTTP status 200
 {
    "..."
    "data": [
-      "purchase":{
-         "price": 10,
-         "quantity": 2,
-         "total": 20
+      {
+         "purchase":{
+            "price": 10,
+            "quantity": 2,
+            "total": 20
+         },
+         "product": {
+            "_id": "123",
+            "name": "product_name",
+            "description": "product description",
+            "price": 10,
+            "popularity": 0
+         }
       },
-      "product": {
-         "_id": "123",
-         "name": "product_name",
-         "description": "product description",
-         "price": 10,
-         "popularity": 0
-      }
    ],
    "..."
 }
