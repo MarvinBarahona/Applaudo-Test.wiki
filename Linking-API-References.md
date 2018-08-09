@@ -1,5 +1,4 @@
 ### Like Product 
-_Not implemented yet_
 ``` http
 POST /api/v1/products/:productId/likes
 ```
@@ -17,7 +16,13 @@ HTTP status 200
 {
    "..."
    "entity": {
-      "productId": "product_id"
+      "product": {
+         "_id": "123",
+         "name": "product_name",
+         "description": "product description",
+         "price": 10,
+         "popularity": 0
+      }
    },
    "..."
 }
@@ -34,7 +39,6 @@ HTTP status 200
 ***
 
 ### Unlike product 
-_Not implemented yet_
 ``` http
 DELETE /api/v1/products/:productId/likes
 ```
@@ -47,12 +51,11 @@ HTTP status 204
 
 | Status | Reason                                         |
 | ------ | ---------------------------------------------- |
-| 404    | Like not found                                 |
+| 404    | Like or product not found                      |
 
 ***
 
 ### My Likes
-_Not implemented yet_
 ``` http
 GET /api/v1/me/likes
 ```
@@ -68,12 +71,14 @@ HTTP status 200
    "..."
    "data": [
       {
-         "id": "product_id",
-         "name": "product name",
-         "quantity": 2,
-         "price": 100,
-         "total": 200
-      }
+         "product": {
+            "_id": "123",
+            "name": "product_name",
+            "description": "product description",
+            "price": 10,
+            "popularity": 0
+         }
+      },
    ],
    "..."
 }
