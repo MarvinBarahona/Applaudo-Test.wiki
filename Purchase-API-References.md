@@ -39,7 +39,7 @@ HTTP status 200
 
 | Status | Reason                                         |
 | ------ | ---------------------------------------------- |
-| 404    | Product not found                              |
+| 404    | Product not found (deleted)                    |
 | 400    | Wrong parameter in the request body            |
 | 422    | Not enough stock in the store                  |
 
