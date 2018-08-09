@@ -59,7 +59,7 @@ HTTP status 204
 ``` http
 GET /api/v1/me/likes
 ```
-_ no pagination, no sortable, no filtering, no field selection _ 
+_no pagination, no sortable, no filtering, no field selection_ 
 
 Get all the likes of the current user. **You need a token to use this route**
 
