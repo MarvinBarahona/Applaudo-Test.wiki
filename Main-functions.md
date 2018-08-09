@@ -4,7 +4,7 @@ See [full source code](https://github.com/MarvinBarahona/Applaudo-Test/blob/mast
 ```javascript
 function(req, res, next){
   var token = req.headers.authorization || "";
-  var uri = req.url;
+  var uri = req.path;
   var method = req.method;
 
   var body = {};
@@ -34,7 +34,10 @@ function(err, req, res, next){
   var errors = err.errors;
 
   // If status is 500 or unset, hide errors. 
-  if(status == 500) errors = ["Server error, please report!"];
+  if(status == 500){
+    errors = ["Server error, please report!"];
+    console.log(err);
+  }
 
   res.status(status).json({errors: errors});
 }
