@@ -103,14 +103,14 @@ HTTP status 204
 ``` http
 GET /api/v1/products
 ```
-_**paginated, sortable (pending), filtering, field selection**_
+_**paginated, sortable, filtering, field selection**_
 
 Get all the active products. **You don't need a token to use this route**
 
    * Pagination: page size from 5 to 20. Default page size is 5 and default page is 1.  
    * Sort by: name or popularity (likes)
    * Filtering by: name contains _string_; active equal _boolean_ (for admins only) 
-   * Field selection: include stock (for admins only), **exclude popularity (pending).**
+   * Field selection: include stock (for admins only), exclude popularity.
 
 * Success response: 
 ```json
