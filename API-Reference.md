@@ -54,7 +54,7 @@ GET /api/v1/example?sort=field1;field2&sort_order=DESC;ASC
 ```json
 {
    "..."
-   "sorted": [
+   "sorting": [
       {
          "by": "field1",
          "order": "DESC"
@@ -108,10 +108,16 @@ Include fields are added to defaults fields, and exclude fields are removed from
 ```json
 {
    "..."
-   "select": {
-      "field1": true,
-      "field2": false  
-   }, 
+   "select": [
+      {
+         "field": "field1",
+         "type": "include"
+      },
+      {
+         "field": "field2",
+         "type": "exclude"
+      },
+   ], 
    "..."
 }
 ```
