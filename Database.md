@@ -41,4 +41,4 @@ As this is a Document Oriented Database, the relations between entities may be i
 * If the _Product Log_ is a _Purchase_, it has to register how many items were bought. **ProductLog-Purchase is an embedded relation**, when a Product Log may have one and only one Purchase related. The total of the Purchase is also in cents. 
 
 ### Liking
-* Each User can like many Products, and each Product may be liked by many Users. **This many-to-many relation is embedded in both entities**, so the Product has a array of users that liked it and each User has an Array of the products he likes. 
+* Each User can like many Products, and each Product may be liked by many Users. **This many-to-many relation is embedded in Product**, so the Product has a array of users that liked it. Each like increase the popularity by one. 
